@@ -54,7 +54,7 @@
     <div class="nav-links">
       <a href="../index.html">Home</a>
       <a href="../explainers/index.html">Explainers</a>
-      <a href="../news/2026-11-23.html">News</a>
+      <a href="../news/2026-11-30.html">News</a>
       <a href="../news/index.html">Archive</a>
       <a href="index.html" aria-current="page">Glossary</a>
       <a href="../about.html">About</a>
@@ -77,6 +77,7 @@
     <a href="#cdr">CDR</a>
     <a href="#checkpoint-inhibitor">Checkpoint inhibitor</a>
     <a href="#crispr">CRISPR</a>
+    <a href="#crispri">CRISPRi</a>
     <a href="#cryo-em">Cryo-EM</a>
     <a href="#de-novo-protein-design">De novo protein design</a>
     <a href="#dna-methylation">DNA methylation</a>
@@ -101,6 +102,7 @@
     <a href="#receptor-antagonist">Receptor antagonist</a>
     <a href="#ribozyme">Ribozyme</a>
     <a href="#rna-splicing">RNA splicing</a>
+    <a href="#scaling-law">Scaling law</a>
     <a href="#transcription-factor">Transcription factor</a>
     <a href="#transcriptome">Transcriptome</a>
     <a href="#tslp">TSLP</a>
@@ -162,6 +164,12 @@
       <div class="term-label">Genetics</div>
       <h3>CRISPR</h3>
       <p>CRISPR is a gene-editing technique adapted from a defence system in bacteria. It uses a guide molecule to take a cutting enzyme to a chosen spot in a cell's DNA, where it can disable a gene or change its sequence. Researchers also use it as a research tool: by disrupting one gene at a time in many cells and measuring what changes in each, they learn what each gene does. Such "CRISPR screens" produce very large datasets, which is where AI analysis is increasingly applied. Used as a medicine, the same technique edits a patient's own cells, but the screens described in the digest are laboratory experiments, not treatments.</p>
+    </div>
+
+    <div class="glossary-term" id="crispri">
+      <div class="term-label">Genetics</div>
+      <h3>CRISPRi (CRISPR interference)</h3>
+      <p>CRISPRi turns a gene down instead of cutting it out. It uses the <a href="#crispr">CRISPR</a> guide system to carry a cutting enzyme that has been deliberately broken to a chosen gene, where it sits on the DNA and blocks the machinery that would copy the gene into a message. The gene stays intact; it just goes quiet. Researchers like this for large screens because it is reversible, works on genes a cell cannot survive losing entirely, and can be dialled part way rather than all the way off. Running it across thousands of genes and then reading each cell&rsquo;s <a href="#transcriptome">transcriptome</a> produces the kind of before-and-after dataset that AI models of cells are trained on, which is why CRISPRi screens show up constantly in virtual cell work.</p>
     </div>
 
     <div class="glossary-term" id="cryo-em">
@@ -306,6 +314,12 @@
       <div class="term-label">Molecular biology</div>
       <h3>RNA splicing</h3>
       <p>RNA splicing is the process by which a cell edits a freshly copied genetic message before it becomes a working set of protein-building instructions — cutting out unneeded sections (introns) and joining the remaining pieces (exons) together, often in different combinations. Splicing the same starting message in different ways lets a single gene produce several distinct proteins, each doing a different job. Splicing can also go wrong: a tumour may splice a gene abnormally to produce a protein fragment that isn't found in healthy cells, which can make that fragment a promising, tumour-specific drug target. Because there are millions of possible splicing events across the genome, AI models trained on large-scale RNA sequencing data are increasingly used to flag which of these many splicing changes are disease-specific, common enough across patients, and realistic to target with a new drug.</p>
+    </div>
+
+    <div class="glossary-term" id="scaling-law">
+      <div class="term-label">Artificial intelligence</div>
+      <h3>Scaling law</h3>
+      <p>A scaling law is a measured relationship between what you put into training an AI model and how well the model then performs. The best-known ones, from language models, say that error falls in a predictable curve as you add more training data, more parameters, or more computing power &mdash; which lets a team work out in advance what a bigger run would buy before paying for it. That predictability is a large part of why so much money has gone into scaling models up. Biology has been slower to produce laws of this kind, partly because biological measurements are noisy in ways that text is not, and recent work argues that the quality of the measurement belongs in the equation alongside the size of the dataset and the size of the model.</p>
     </div>
 
     <div class="glossary-term" id="transcription-factor">

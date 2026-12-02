@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>This week in Biotech + AI — November 30, 2026 — Cultured Machine</title>
+<meta name="description" content="Curated, plain-English news at the intersection of biotech and AI: OpenAI's general GPT-6 models design proteins that bind in the lab, 805 teams show virtual cell models still miss what makes each cell type different, a Nature Machine Intelligence paper makes measurement noise a scaling limit, Biogen hires METiS to design AI lipid capsules that reach muscle, and AstraZeneca re-signs with Tempus for five more years of cancer records.">
+<link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <nav class="nav">
+    <a class="brand" href="../index.html">
+      <span class="logo">CM</span>
+      <span>Cultured Machine <span class="tagline">· biology learns to compute</span></span>
+    </a>
+    <div class="nav-links">
+      <a href="../index.html">Home</a>
+      <a href="../explainers/index.html">Explainers</a>
+      <a href="2026-11-30.html" aria-current="page">News</a>
+      <a href="index.html">Archive</a>
+      <a href="../wiki/index.html">Glossary</a>
+      <a href="../about.html">About</a>
+    </div>
+  </nav>
+</header>
+
+<main>
+  <div class="eyebrow">Weekly digest</div>
+  <h1>This week in Biotech + AI</h1>
+  <p class="meta">Week of November 30, 2026 · 5 stories · ~5 min read</p>
+  <p class="lead">Five stories in plain English, each with one line on why it matters and one on what the news does not prove.</p>
+
+  <div class="callout">
+    <strong>The week in three lines:</strong>
+    <ul class="tldr">
+      <li><a href="#story-gpt6-proteins"><strong>A general chatbot model designed proteins that stuck to their targets.</strong> 35 of 322 worked in a lab, and specialist software still did the filtering.</a></li>
+      <li><a href="#story-virtual-cell-challenge"><strong>The best virtual cell models mostly copy answers measured in other cells.</strong> The part specific to a cell type is still missing.</a></li>
+      <li><a href="#story-noise-scaling-law"><strong>Many single-cell methods catch under half of a cell's RNA.</strong> A new paper argues more data will not fix that.</a></li>
+    </ul>
+  </div>
+
+  <div class="topic-filter" id="topicFilter">
+    <button class="topic-chip all" data-topic="all" aria-pressed="true"><span class="dot"></span>All</button>
+    <button class="topic-chip chip-protein" data-topic="protein" aria-pressed="false"><span class="dot"></span>Protein</button>
+    <button class="topic-chip chip-reality" data-topic="reality" aria-pressed="false"><span class="dot"></span>Reality</button>
+    <button class="topic-chip chip-foundation" data-topic="foundation" aria-pressed="false"><span class="dot"></span>Foundation</button>
+    <button class="topic-chip chip-funding" data-topic="funding" aria-pressed="false"><span class="dot"></span>Funding</button>
+    <button class="topic-chip chip-oncology" data-topic="oncology" aria-pressed="false"><span class="dot"></span>Oncology</button>
+  </div>
+
+  <div id="stories">
+
+    <article class="news-card lead topic-protein" data-topic="protein" id="story-gpt6-proteins">
+      <div class="rail"></div>
+      <div class="body">
+        <div class="topbar">
+          <span class="topic-tag tag-protein">Protein</span>
+          <span class="date">November 24, 2026</span>
+        <button class="story-share" data-share-text="OpenAI says its general GPT-6 models designed proteins by reasoning and writing code. A lab built 322 of them and 35 stuck to their targets. Specialist software still did the filtering. — Cultured Machine" aria-label="Share this story" title="Share this story"><svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg></button></div>
+        <h3>OpenAI's general-purpose model designed proteins that bind</h3>
+        <p class="dek">writing code instead of running a biology model</p>
+        <p class="summary">Designing a protein to grip a chosen target has been the job of software that does nothing else, trained on nothing but proteins. On November 24 OpenAI said its general GPT-6 models can do part of that job using only reasoning and code. A company called Onava made 322 of the resulting designs and tested them against five human target proteins. Thirty-five bound — about one in nine — and every one of the five targets had at least one hit.</p>
+        <p class="summary">The model draws the shape. GPT-6.2 wrote and ran code to generate 3D backbones, the folded form a <a href="../wiki/index.html#miniprotein">small protein</a> would take if it were built; separate specialist models then chose the amino-acid letters and <a href="../explainers/alphafold.html">predicted structures</a> to filter which candidates were worth making. Handed a known shape with its sequence hidden, the model wrote replacements that still worked: 75 of 88 bound for one target, 8 of 59 for another. It also redesigned the gripping loops of antibodies — the <a href="../wiki/index.html#cdr">CDRs</a> — and 128 of 182 single-domain designs showed signs of binding.</p>
+        <div class="why"><strong>Why it matters:</strong> <a href="../explainers/ai-protein-design.html">Protein design</a> has been a specialist craft with specialist tools, and a general model doing a chunk of it means far more people can attempt it.</div>
+        <p class="catch"><strong>The catch:</strong> This is OpenAI's own post and an unreviewed preprint. The lab campaign leaned on specialist models to filter candidates, and OpenAI says plainly that the results do not establish design without that help. Hit rates also depend on how strictly you filter and what counts as binding; OpenAI notes the original RFdiffusion work reported higher rates. The lab tests show binding and nothing else — not selectivity, not stability, not that any of these molecules does anything useful in a body. For the antibody work, OpenAI concedes the public antibody-target pairs may have been in the training data.</p>
+        <p class="sources">Sources: <a href="https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities/">OpenAI announcement</a> · <a href="https://cdn.openai.com/pdf/gpt-6-a-universal-foundation-model-for-protein-biology.pdf">Preprint (PDF)</a></p>
+      </div>
+    </article>
+
+    <article class="news-card topic-reality" data-topic="reality" id="story-virtual-cell-challenge">
+      <div class="rail"></div>
+      <div class="body">
+        <div class="topbar">
+          <span class="topic-tag tag-reality">Reality</span>
+          <span class="date">November 19, 2026</span>
+        <button class="story-share" data-share-text="805 teams tried to predict how a cell responds to switching off a gene. The winners mostly carried over answers measured in other cell types. The cell-specific part is still missing. — Cultured Machine" aria-label="Share this story" title="Share this story"><svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg></button></div>
+        <h3>Virtual cell models still cannot tell one cell type from another</h3>
+        <p class="dek">measuring how far perturbation models actually are</p>
+        <p class="summary">Turn a gene down in a heart cell and in a leukaemia cell and you get two different answers. Arc Institute asked 805 teams to predict those answers for 300 gene knockdowns in three cell types for which it handed out no experimental data at all — only healthy, untouched cells and a list of genes. Illumina's BioInsight AI Lab won on November 19 with a score of 0.44, on a scale where 0 means the cell's average behaviour and 1 means a repeat of the real experiment. Second place, two independent researchers working from public data alone, scored 0.33.</p>
+        <p class="summary">Here is the part worth sitting with. None of the three winning entries generated cells from scratch. Each took measured responses to the same knockdowns in <em>other</em> cell lines, weighted them by how trustworthy and how similar they looked, and carried them across. So the predictions came out nearly identical from one cell type to the next: Arc measured a similarity of 0.77 to 0.89 across the top ten entries, where the real experiments agreed with each other only 0.55. The <a href="../wiki/index.html#crispri">CRISPRi</a> screens and the <a href="../wiki/index.html#transcriptome">transcriptome</a> readouts are there. What the models have not learned is the thing that makes a cell type a cell type.</p>
+        <div class="why"><strong>Why it matters:</strong> The point of a <a href="../wiki/index.html#virtual-cell">virtual cell</a> is to test an idea on a computer instead of in a dish, and the models have not yet learned the one fact that would make that worth doing.</div>
+        <p class="catch"><strong>The catch:</strong> Arc says the 0.44 figure is not an accuracy, and that the six metrics behind it vary widely. The winners also over-call: real knockdowns changed a median of 22 to 44 genes, while the first-placed entry flagged around 500. Teams could watch their test scores and re-upload, so the final order partly reflects that. One result cuts the other way: the second-placed entry used 222 public datasets and no private atlas, which suggests carefully harmonised open data can compete with the big in-house collections.</p>
+        <p class="sources">Sources: <a href="https://arcinstitute.org/news/virtual-cell-challenge-2026-wrap-up">Arc Institute wrap-up</a> · <a href="https://www.illumina.com/science/genomics-research/articles/introducing-the-cellularai-algorithm--predicting-single-cell-res.html">Illumina on the winning algorithm</a></p>
+      </div>
+    </article>
+
+    <article class="news-card topic-foundation" data-topic="foundation" id="story-noise-scaling-law">
+      <div class="rail"></div>
+      <div class="body">
+        <div class="topbar">
+          <span class="topic-tag tag-foundation">Foundation</span>
+          <span class="date">November 26, 2026</span>
+        <button class="story-share" data-share-text="A Nature Machine Intelligence paper puts a number on something awkward for AI models of cells: many methods catch under half of a cell's RNA, and no amount of extra data fixes that. — Cultured Machine" aria-label="Share this story" title="Share this story"><svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg></button></div>
+        <h3>Better measurements may beat more data for biology models</h3>
+        <p class="dek">putting a number on what noise costs</p>
+        <p class="summary">Reading a single cell is lossy work. Many of the methods in common use catch fewer than half of the RNA molecules inside the cell they are measuring. A paper published on November 26 in <em>Nature Machine Intelligence</em> argues that this loss is a ceiling on how good AI models of cells can get, and that it behaves predictably enough to plan around. The authors, from Harvard Medical School, MIT and the Boston company Cellular Intelligence, put measurement noise alongside dataset size and model size as a third <a href="../wiki/index.html#scaling-law">scaling</a> dimension, and report a logarithmic relationship between the noise and how well a model performs.</p>
+        <p class="summary">The test was done on computers, by spoiling good data on purpose. The team ran more than 2,000 combinations of model, task and noise level across gene-expression, microscopy and protein-sequence data, then watched performance fall as the measurements degraded. <a href="../explainers/protein-language-models.html">Protein sequence models</a> shrugged off the error rates of modern sequencing. Single-cell models did not. Of the two architectures named, the transformer-based Geneformer handled noise better, while scVI, a variational autoencoder, captured more biology — an uncomfortable pairing for anyone assuming the transformer is simply the right shape for cell data.</p>
+        <div class="why"><strong>Why it matters:</strong> Nearly everyone building a <a href="../wiki/index.html#foundation-model">foundation model</a> of cells is buying more cells and more compute, and this says a cheaper, cleaner measurement might buy more than either.</div>
+        <p class="catch"><strong>The catch:</strong> It is peer reviewed, which is more than most claims in this field manage. But the announcement came from Cellular Intelligence, whose scientific co-founder co-led the paper and whose product is a cell-signalling foundation model, so the conclusion flatters the company's own approach. The figures above come from that announcement rather than from our reading of the paper, and the announcement gives no equation, no coefficients and no named performance measure for the scaling relationship it describes.</p>
+        <p class="sources">Sources: <a href="https://www.nature.com/articles/s42256-026-01332-7">Nature Machine Intelligence paper</a> · <a href="https://www.biospace.com/press-releases/cellular-intelligence-announces-nature-machine-intelligence-publication-establishing-a-new-scaling-law-for-biological-ai">Cellular Intelligence announcement</a></p>
+      </div>
+    </article>
+
+    <article class="news-card topic-funding" data-topic="funding" id="story-metis-biogen">
+      <div class="rail"></div>
+      <div class="body">
+        <div class="topbar">
+          <span class="topic-tag tag-funding">Funding</span>
+          <span class="date">November 30, 2026</span>
+        <button class="story-share" data-share-text="Injected mRNA capsules nearly all end up in the liver. Biogen is paying METiS TechBio, which designs the fatty capsules with AI, to find ones that reach muscle instead. — Cultured Machine" aria-label="Share this story" title="Share this story"><svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg></button></div>
+        <h3>Biogen hires an AI lipid designer to reach muscle</h3>
+        <p class="dek">finding a capsule that goes somewhere new</p>
+        <p class="summary">An <a href="../wiki/index.html#mrna">mRNA</a> drug is useless if it lands in the wrong organ. The <a href="../wiki/index.html#lipid-nanoparticle">lipid nanoparticles</a> that carry mRNA into cells go overwhelmingly to the liver when injected, which is why liver diseases got the first ones. Biogen has signed METiS TechBio to design capsules that reach muscle instead. METiS is in line for up to the mid-teens of millions of dollars over three years, covering an upfront payment, research costs and one preclinical milestone, then roughly $500 million in later milestones and tiered royalties if a drug ever sells.</p>
+        <p class="summary">The AI picks the lipid. METiS says its NanoForge platform holds a library of more than ten million ionizable lipids, uses lipid language models and generative algorithms to choose candidates from it, and predicts about 20 of their properties — including where in the body they end up — before anything is made; survivors go to a high-throughput lab rig for real testing. Biogen takes development and worldwide commercial rights. This is the second big drugmaker to buy the same approach: Lilly signed a deal worth up to $1.1 billion in October, for tissue-specific delivery more broadly.</p>
+        <div class="why"><strong>Why it matters:</strong> mRNA and gene-editing drugs are limited less by the instructions they carry than by where the carrier goes, and muscle is where diseases like muscular dystrophy do their damage.</div>
+        <p class="catch"><strong>The catch:</strong> There is no molecule, no named disease and no stated number of targets. The mid-teens-of-millions figure bundles the upfront payment with research reimbursement and a milestone, so it is not cash on signing, and the $500 million is contingent on success that may never come. Every platform figure here is METiS's own, with no peer-reviewed paper or outside benchmark behind it, and the terms come from the company's own stock-exchange announcement.</p>
+        <p class="sources">Sources: <a href="https://www.tipranks.com/news/company-announcements/metis-techbio-announces-ai-enabled-lnp-research-collaboration-with-biogen">METiS company announcement (via TipRanks)</a> · <a href="https://www.metispharma.com/en/jsyyf.html">METiS platform description</a></p>
+      </div>
+    </article>
+
+    <article class="news-card topic-oncology" data-topic="oncology" id="story-tempus-astrazeneca">
+      <div class="rail"></div>
+      <div class="body">
+        <div class="topbar">
+          <span class="topic-tag tag-oncology">Oncology</span>
+          <span class="date">November 25, 2026</span>
+        <button class="story-share" data-share-text="AstraZeneca has extended its deal for Tempus's matched cancer records by five years, to the end of 2031, to help pick which patients a drug will help. No price, and no model named. — Cultured Machine" aria-label="Share this story" title="Share this story"><svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg></button></div>
+        <h3>AstraZeneca re-signs for five more years of cancer records</h3>
+        <p class="dek">paying for records rather than molecules</p>
+        <p class="summary">Most cancer drugs help a minority of the people who take them, and the records that could show which minority sit scattered across hospital systems that do not talk to each other. Tempus built a business out of stitching them together: a tumour's gene sequencing lined up with what then happened to the patient. On November 25 AstraZeneca extended its deal for that collection by five years, running from January 2027 to the end of 2031. Neither company said what it costs.</p>
+        <p class="summary">The AI sits downstream of the data, and the announcement is thin about it. AstraZeneca gets wider access to Lens, Tempus's analytics platform, plus computing power, and says it will use models built on the matched clinical and molecular records to pick the patients most likely to benefit from a drug still in testing. No model is named and no accuracy figure appears anywhere. A separate <a href="../wiki/index.html#foundation-model">foundation model</a> project the two run with a company called Pathos is described as a different piece of work.</p>
+        <div class="why"><strong>Why it matters:</strong> A drug that fails across everyone can still work in the right tenth of patients, and finding that tenth is now worth a five-year contract to one of the world's largest drugmakers.</div>
+        <p class="catch"><strong>The catch:</strong> This is Tempus's release with an AstraZeneca quote inside it. No money, no exclusivity, no data volume beyond the company's description of its own library as one of the world's largest. The first five years of the partnership ran their course without this announcement naming a single drug, biomarker or model that came out of them.</p>
+        <p class="sources">Sources: <a href="https://www.biospace.com/press-releases/tempus-announces-five-year-extension-of-strategic-oncology-collaboration-with-astrazeneca">Tempus press release (via BioSpace)</a></p>
+      </div>
+    </article>
+
+  </div>
+
+  <div class="callout" style="margin-top:36px;">
+    <strong>How this digest is made:</strong> stories are gathered from trusted biotech and AI sources, summarized in plain English, and fact-checked against the primary source before publishing. Each links out so you can go deeper. <a href="../about.html">More on the process →</a>
+  </div>
+
+  <div style="margin-top:16px; text-align:center;">
+    <a class="btn" href="https://twitter.com/intent/tweet?text=This%20week%20in%20Biotech%20%2B%20AI%20%28November%2030%2C%202026%29%20%E2%80%94%20Cultured%20Machine&url=https%3A%2F%2Fhi-kay.github.io%2Fcultured-machine%2Fnews%2F2026-11-30.html" target="_blank" rel="noopener noreferrer" style="display:inline-flex; align-items:center; gap:8px;">
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+      Share on X
+    </a>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div>© <span id="year"></span> Cultured Machine · Biotech learns to compute.</div>
+    <div><a href="../about.html">About</a> · <a href="../explainers/alphafold.html">Explainers</a> · <a href="../index.html">Home</a></div>
+  </div>
+</footer>
+
+<script>
+document.getElementById('year').textContent = new Date().getFullYear();
+
+/* Topic filter */
+(function(){
+  const filter = document.getElementById('topicFilter');
+  const chips = [...filter.querySelectorAll('.topic-chip')];
+  const cards = [...document.querySelectorAll('#stories .news-card')];
+  filter.addEventListener('click', e => {
+    const chip = e.target.closest('.topic-chip');
+    if (!chip) return;
+    chips.forEach(c => c.setAttribute('aria-pressed', c === chip ? 'true' : 'false'));
+    const topic = chip.dataset.topic;
+    cards.forEach(card => {
+      const show = (topic === 'all') || (card.dataset.topic === topic);
+      card.classList.toggle('hidden', !show);
+    });
+  });
+})();
+</script>
+<script src="../js/glossary-tooltip.js" defer></script>
+<script src="../js/share-story.js" defer></script>
+</body>
+</html>

@@ -226,6 +226,7 @@ Do not put the caveat in the TL;DR. It belongs in "The catch".
   - `cdr` — CDR (complementarity-determining region)
   - `checkpoint-inhibitor` — Checkpoint inhibitor
   - `crispr` — CRISPR
+  - `crispri` — CRISPRi (CRISPR interference)
   - `cryo-em` — Cryo-EM
   - `de-novo-protein-design` — De novo protein design
   - `dna-methylation` — DNA methylation
@@ -250,6 +251,7 @@ Do not put the caveat in the TL;DR. It belongs in "The catch".
   - `receptor-antagonist` — Receptor antagonist
   - `ribozyme` — Ribozyme
   - `rna-splicing` — RNA splicing
+  - `scaling-law` — Scaling law
   - `transcription-factor` — Transcription factor
   - `transcriptome` — Transcriptome
   - `tslp` — TSLP
