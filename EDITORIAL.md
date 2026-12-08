@@ -223,8 +223,10 @@ Do not put the caveat in the TL;DR. It belongs in "The catch".
   - `aptamer` — Aptamer
   - `binding-affinity` — Binding affinity
   - `bispecific-antibody` — Bispecific antibody
+  - `car-t` — CAR T-cell therapy
   - `cdr` — CDR (complementarity-determining region)
   - `checkpoint-inhibitor` — Checkpoint inhibitor
+  - `codon` — Codon
   - `crispr` — CRISPR
   - `crispri` — CRISPRi (CRISPR interference)
   - `cryo-em` — Cryo-EM

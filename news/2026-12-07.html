@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>This week in Biotech + AI — December 7, 2026 — Cultured Machine</title>
+<meta name="description" content="Curated, plain-English news at the intersection of biotech and AI: Google DeepMind's CellGemma predicts cell responses on a single GPU, Nvidia's codon-level models raise protein output fourfold, Insilico's AI-designed pain pill takes its first human dose in the founder, Lilly pays Biolojic more than $1 billion for switchable antibodies, and Xaira's lab robot learns to look before it moves.">
+<link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <nav class="nav">
+    <a class="brand" href="../index.html">
+      <span class="logo">CM</span>
+      <span>Cultured Machine <span class="tagline">· biology learns to compute</span></span>
+    </a>
+    <div class="nav-links">
+      <a href="../index.html">Home</a>
+      <a href="../explainers/index.html">Explainers</a>
+      <a href="2026-12-07.html" aria-current="page">News</a>
+      <a href="index.html">Archive</a>
+      <a href="../wiki/index.html">Glossary</a>
+      <a href="../about.html">About</a>
+    </div>
+  </nav>
+</header>
+
+<main>
+  <div class="eyebrow">Weekly digest</div>
+  <h1>This week in Biotech + AI</h1>
+  <p class="meta">Week of December 7, 2026 · 5 stories · ~5 min read</p>
+  <p class="lead">Five stories, told plainly, each with one line on why it matters and one on the honest limits.</p>
+
+  <div class="callout">
+    <strong>The week in three lines:</strong>
+    <ul class="tldr">
+      <li><a href="#story-cellgemma"><strong>A model that predicts how cells react to drugs now fits on one graphics card.</strong> Google says it beat a plain average on all 32 of its own tests.</a></li>
+      <li><a href="#story-ism9528"><strong>The first person to swallow Insilico's AI-designed painkiller was the company's chief executive.</strong> One volunteer, three doses, nine days.</a></li>
+      <li><a href="#story-codonfm"><strong>Rewriting a gene's spelling without changing the protein made cells produce four times more of it.</strong> Two reporter proteins, one cell line.</a></li>
+    </ul>
+  </div>
+
+  <div class="topic-filter" id="topicFilter">
+    <button class="topic-chip all" data-topic="all" aria-pressed="true"><span class="dot"></span>All</button>
+    <button class="topic-chip chip-foundation" data-topic="foundation" aria-pressed="false"><span class="dot"></span>Foundation</button>
+    <button class="topic-chip chip-discovery" data-topic="discovery" aria-pressed="false"><span class="dot"></span>Discovery</button>
+    <button class="topic-chip chip-protein" data-topic="protein" aria-pressed="false"><span class="dot"></span>Protein</button>
+    <button class="topic-chip chip-funding" data-topic="funding" aria-pressed="false"><span class="dot"></span>Funding</button>
+    <button class="topic-chip chip-reality" data-topic="reality" aria-pressed="false"><span class="dot"></span>Reality</button>
+  </div>
+
+  <div id="stories">
+
+    <article class="news-card lead topic-foundation" data-topic="foundation" id="story-cellgemma">
+      <div class="rail"></div>
+      <div class="body">
+        <div class="topbar">
+          <span class="topic-tag tag-foundation">Foundation</span>
+          <span class="date">December 1, 2026</span>
+        <button class="story-share" data-share-text="Google DeepMind's CellGemma predicts how a cell will react to a drug, and runs on a single workstation GPU. In a lab test, drugs it picked made tumour cells visible to CAR T cells. — Cultured Machine" aria-label="Share this story" title="Share this story"><svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg></button></div>
+        <h3>DeepMind's new cell model runs on a single graphics card</h3>
+        <p class="dek">shrinking a prediction engine to desk size</p>
+        <p class="summary">Finding out what a drug does to a cell normally means growing the cells, treating them and reading what changed, one experiment at a time. Google DeepMind released CellGemma on December 1, a model that tries to predict that answer instead, and it is roughly a sixth the size of the 27-billion-parameter version the lab put out last year. It runs on one workstation graphics card, and the weights are free to download and use commercially.</p>
+        <p class="summary">The model reads a cell as a sentence. Each of the roughly 20,000 human genes gets its own token, so a cell becomes a list of the genes currently switched on; the drug, immune signal or <a href="../wiki/index.html#crispr">CRISPR</a> edit is read alongside it, as a chemical structure or as the local network of proteins around the target. CellGemma then writes out only the genes that shift up or down compared with the response an average cell would give — the part specific to <em>this</em> cell is what it is trained to produce. Training covered more than 564 million cell states. DeepMind also ran it as a search engine: over a million simulated experiments across the whole genome and 15,000 drugs, hunting for something that would raise a tumour marker called GPNMB. Several of the drugs it shortlisted did raise GPNMB on thyroid cancer cells in a dish, and <a href="../wiki/index.html#car-t">CAR T cells</a> then killed those cells, which they could not do without the pretreatment.</p>
+        <div class="why"><strong>Why it matters:</strong> A <a href="../wiki/index.html#foundation-model">foundation model</a> of cells that needs a cloud cluster belongs to a handful of companies, and one that needs a single card belongs to any lab with a graduate student.</div>
+        <p class="catch"><strong>The catch:</strong> This is Google's own blog post and its own unreviewed report. The headline accuracy claim — about 50% more real biological signal than a plain statistical average — is measured against a weak baseline, and the 32 benchmarks it swept are DeepMind's own selection. The lab work is one target, one cancer type and a dish, with no count of how many shortlisted drugs failed. It is also worth remembering what the Arc Institute's contest found three weeks ago: models in this family still barely distinguish one cell type from another, and a blog post does not settle that.</p>
+        <p class="sources">Sources: <a href="https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/">Google DeepMind announcement</a> · <a href="https://storage.googleapis.com/deepmind-media/gemma/cellgemma-report.pdf">Technical report (PDF)</a> · <a href="https://huggingface.co/google/cellgemma-e4b">Model weights</a></p>
+      </div>
+    </article>
+
+    <article class="news-card topic-discovery" data-topic="discovery" id="story-ism9528">
+      <div class="rail"></div>
+      <div class="body">
+        <div class="topbar">
+          <span class="topic-tag tag-discovery">Discovery</span>
+          <span class="date">December 2, 2026</span>
+        <button class="story-share" data-share-text="Insilico Medicine's AI-designed non-opioid painkiller has been in a human for the first time. The human was the company's founder and chief executive, and he was the only volunteer. — Cultured Machine" aria-label="Share this story" title="Share this story"><svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg></button></div>
+        <h3>An AI-designed painkiller's first human dose went to the chief executive</h3>
+        <p class="dek">a founder volunteering for his own molecule</p>
+        <p class="summary">Insilico Medicine's experimental pain pill has now been given to a person, and the person was Alex Zhavoronkov, the company's founder and chief executive, who enrolled as the volunteer. The study, announced on December 2, was an open-label single-ascending-dose <a href="../wiki/index.html#phase-trials">Phase 1</a> run at a clinic in Abu Dhabi: 25 mg, 45 mg and 90 mg on days 1, 4 and 7, across nine days in late October and early November. The drug, ISM9528, is an oral non-opioid candidate for pain after surgery and for nerve pain. Insilico reports exposure rising in step with the dose and a half-life of about nine hours.</p>
+        <p class="summary">Two of the company's platforms did the design work, and Insilico names which did what: PandaOmics picked the biological target, and Chemistry42 generated the molecule from scratch. Four months passed between the compound being nominated as a candidate, in July, and the first dose. Alongside the safety and blood-level measurements, the study used a cold-water pain test, electrical stimulation at the ankle and a capsaicin patch on the torso — chilli-pepper chemistry used to provoke a measurable pain response.</p>
+        <div class="why"><strong>Why it matters:</strong> A painkiller that works on surgical and nerve pain without touching the opioid system is one of the clearest unmet needs in medicine, and this is how fast a computationally designed one can now reach a human.</div>
+        <p class="catch"><strong>The catch:</strong> One volunteer, and not an arm's-length one — a chief executive dosing himself is a choice about optics as much as science, and it tells you nothing about safety in a population. Insilico has not said what ISM9528's target is or how it works, which makes the AI claim impossible to check from outside. There is no efficacy result here, because that was not the point of the study, and the animal data behind it is described with adjectives rather than numbers. The trial is at least registered publicly, as NCT07932041, so the protocol can be read.</p>
+        <p class="sources">Sources: <a href="https://en.prnasia.com/releases/global/establishing-local-r-d-loop-in-abu-dhabi-insilico-medicine-completes-first-in-human-dosing-for-ism9528-558991.shtml">Insilico Medicine announcement</a></p>
+      </div>
+    </article>
+
+    <article class="news-card topic-protein" data-topic="protein" id="story-codonfm">
+      <div class="rail"></div>
+      <div class="body">
+        <div class="topbar">
+          <span class="topic-tag tag-protein">Protein</span>
+          <span class="date">December 2, 2026</span>
+        <button class="story-share" data-share-text="Several three-letter DNA words spell the same amino acid, and the choice is not neutral. Nvidia's new codon-level models rewrote genes without changing the protein and raised output about fourfold. — Cultured Machine" aria-label="Share this story" title="Share this story"><svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg></button></div>
+        <h3>Respelling a gene made cells produce four times more protein</h3>
+        <p class="dek">same protein, different spelling</p>
+        <p class="summary">The genetic code has synonyms. Six different three-letter <a href="../wiki/index.html#codon">codons</a> all mean leucine, and for decades a swap between them was filed under "silent" — same protein, no consequence. Nvidia released two five-billion-parameter models on December 2 that treat the choice as information worth modelling. Genes respelled using them produced close to four times more green fluorescent protein and about twice as much luciferase in a human lung cell line, with the protein sequence untouched.</p>
+        <p class="summary">Most protein models read amino acids. These read codons: each three-letter word is its own token, and the model is trained by hiding words and predicting what belongs there, so it learns which spellings real genomes favour where. That gives two outputs. One is a redesigned gene for making more of a protein — useful for manufacturing an <a href="../wiki/index.html#mrna">mRNA</a> drug or a reagent. The other is a score for a silent variant found in a patient: on a set of 1,471 synonymous changes seen in cancers, Nvidia reports the new models separating them from matched harmless ones better than the methods it compared against. The weights are published and the code is on GitHub.</p>
+        <div class="why"><strong>Why it matters:</strong> Hundreds of thousands of "silent" mutations sit in patient databases marked as probably meaningless, and the same spelling choices decide how much drug a factory gets out of a batch.</div>
+        <p class="catch"><strong>The catch:</strong> A company blog post with no paper behind it, and no description of what the models were trained on. The expression result is two reporter proteins in one cell line, A549, which is a long way from a therapeutic protein in a manufacturing run. Most of the comparison numbers exist only inside the figures, with nothing in the text to quote. Nvidia says plainly that its variant score reflects what the model prefers, not evidence that a variant causes disease.</p>
+        <p class="sources">Sources: <a href="https://developer.nvidia.com/blog/boost-protein-expression-and-predict-variant-effects-with-codonfm-5b/">Nvidia technical blog</a> · <a href="https://github.com/NVIDIA-BioNeMo/CodonFM">Code</a> · <a href="https://huggingface.co/nvidia/CodonFM-Encodon-5B-v1">Model weights</a></p>
+      </div>
+    </article>
+
+    <article class="news-card topic-funding" data-topic="funding" id="story-biolojic-lilly">
+      <div class="rail"></div>
+      <div class="body">
+        <div class="topbar">
+          <span class="topic-tag tag-funding">Funding</span>
+          <span class="date">December 1, 2026</span>
+        <button class="story-share" data-share-text="Biolojic designs antibodies whose arms can grip either of two targets, so one molecule behaves like several drugs. Lilly has come back for more, with over $1 billion in milestones on the table. — Cultured Machine" aria-label="Share this story" title="Share this story"><svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg></button></div>
+        <h3>Lilly returns for antibodies whose arms can switch targets</h3>
+        <p class="dek">one molecule asked to behave like several</p>
+        <p class="summary">An antibody is a Y, and each arm of a natural one grips a single target. Biolojic Design builds what it calls multibodies: ordinary-looking antibodies whose arms can each bind either of two targets, so which job the molecule does depends on what is around it. Eli Lilly signed a multi-target deal for them on December 1, with an undisclosed upfront payment and equity investment, more than $1 billion in milestone payments if the programmes succeed, and royalties on anything sold. Neither the diseases nor the number of targets was named.</p>
+        <p class="summary">This is Lilly's second go. The two signed a diabetes collaboration in 2021 worth up to $121 million, and nothing has been published from it since. The new terms are roughly eight times larger. On the computational side the companies say less than you would like: Biolojic describes a platform that designs antibodies to hit chosen patches on a target protein, closer to a <a href="../wiki/index.html#bispecific-antibody">bispecific antibody</a> designed with software in the loop than to a model generating candidates from nothing, and no source names the model, the training data or any benchmark. The company's own lead molecule, BD200, is a multibody <a href="../wiki/index.html#antibody-drug-conjugate">antibody-drug conjugate</a> whose arms recognise either Nectin-4 or Trop2; it cleared an <a href="../wiki/index.html#ind">IND</a> in November.</p>
+        <div class="why"><strong>Why it matters:</strong> The price is the message — a large drugmaker has looked at the same partner it paid $121 million in 2021 and decided the approach is now worth eight times that.</div>
+        <p class="catch"><strong>The catch:</strong> The billion is milestones, which are paid only if molecules work, and the money that changed hands this week was not disclosed. No multibody has produced human efficacy data; "clinically validated" is Biolojic's phrase for having reached a trial, not for having worked in one. BD200's first patient has not been reported as dosed. Lilly did not comment, and the deal terms come from Biolojic's own release and the trade coverage of it.</p>
+        <p class="sources">Sources: <a href="https://www.fiercebiotech.com/biotech/eli-lilly-arms-itself-biolojic-designs-multibodies-1b-pact">Fierce Biotech</a> · <a href="https://www.biopharminternational.com/view/biolojic-design-lilly-ai-multibody-antibody-collaboration">BioPharm International</a></p>
+      </div>
+    </article>
+
+    <article class="news-card topic-reality" data-topic="reality" id="story-xaira-automate">
+      <div class="rail"></div>
+      <div class="body">
+        <div class="topbar">
+          <span class="topic-tag tag-reality">Reality</span>
+          <span class="date">December 3, 2026</span>
+        <button class="story-share" data-share-text="The hard part of automating a lab is not the robot arm. It is what happens when a drawer is already closed. Xaira's arm now watches a camera feed and recognises more than 20 such conditions. — Cultured Machine" aria-label="Share this story" title="Share this story"><svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg></button></div>
+        <h3>Xaira's lab robot learns to look before it moves</h3>
+        <p class="dek">automation meeting the parts that go wrong</p>
+        <p class="summary">A robot arm running a fixed sequence of moves works until the lab stops matching the script. A drawer is already closed, a slot is already empty, and the arm carries on regardless. Xaira Therapeutics said on December 3 that its arm now checks the state of an instrument before each step and changes what it does next. If the drawer is empty it skips the unload. If the drawer shut during loading, it puts the plate down, reopens the drawer and finishes the job.</p>
+        <p class="summary">The checking is done by a model watching a camera. Camera views go to Nvidia's Cosmos, a vision-language model fine-tuned for this, and the arm recognises more than 20 situations it might meet mid-task; it also keeps a live 3D map of its surroundings and plans around obstacles. When it meets something it cannot resolve, it stops and hands the decision up to X-Scientist, the <a href="../wiki/index.html#ai-agent">AI agent</a> that schedules the lab's work, or to a human. Protective stops run on a separate computer wired straight to the robot controller, so no model can talk the arm out of halting.</p>
+        <div class="why"><strong>Why it matters:</strong> Software can now design far more molecules than any lab can test, and the thing standing between the two is unattended hours on real instruments.</div>
+        <p class="catch"><strong>The catch:</strong> Xaira published no numbers for the new capability — no success rate, no run count, no comparison with the fixed-sequence version. The throughput figures in circulation, 18 plates of protein samples in seven days and 80% more than an office-hours schedule, come from an earlier post and predate this change. A fully self-driving lab is described as the goal, not the state.</p>
+        <p class="sources">Sources: <a href="https://www.xaira.com/news/x-automate-now-runs-with-real-time-intelligence">Xaira engineering post</a></p>
+      </div>
+    </article>
+
+  </div>
+
+  <div class="callout" style="margin-top:36px;">
+    <strong>How this digest is made:</strong> stories are gathered from trusted biotech and AI sources, summarized in plain English, and fact-checked against the primary source before publishing. Each links out so you can go deeper. <a href="../about.html">More on the process →</a>
+  </div>
+
+  <div style="margin-top:16px; text-align:center;">
+    <a class="btn" href="https://twitter.com/intent/tweet?text=This%20week%20in%20Biotech%20%2B%20AI%20%28December%207%2C%202026%29%20%E2%80%94%20Cultured%20Machine&url=https%3A%2F%2Fhi-kay.github.io%2Fcultured-machine%2Fnews%2F2026-12-07.html" target="_blank" rel="noopener noreferrer" style="display:inline-flex; align-items:center; gap:8px;">
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+      Share on X
+    </a>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div>© <span id="year"></span> Cultured Machine · Biotech learns to compute.</div>
+    <div><a href="../about.html">About</a> · <a href="../explainers/alphafold.html">Explainers</a> · <a href="../index.html">Home</a></div>
+  </div>
+</footer>
+
+<script>
+document.getElementById('year').textContent = new Date().getFullYear();
+
+/* Topic filter */
+(function(){
+  const filter = document.getElementById('topicFilter');
+  const chips = [...filter.querySelectorAll('.topic-chip')];
+  const cards = [...document.querySelectorAll('#stories .news-card')];
+  filter.addEventListener('click', e => {
+    const chip = e.target.closest('.topic-chip');
+    if (!chip) return;
+    chips.forEach(c => c.setAttribute('aria-pressed', c === chip ? 'true' : 'false'));
+    const topic = chip.dataset.topic;
+    cards.forEach(card => {
+      const show = (topic === 'all') || (card.dataset.topic === topic);
+      card.classList.toggle('hidden', !show);
+    });
+  });
+})();
+</script>
+<script src="../js/glossary-tooltip.js" defer></script>
+<script src="../js/share-story.js" defer></script>
+</body>
+</html>
