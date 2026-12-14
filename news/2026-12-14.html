@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>This week in Biotech + AI — December 14, 2026 — Cultured Machine</title>
+<meta name="description" content="Curated, plain-English news at the intersection of biotech and AI: Google DeepMind's AlphaFold Kinome guesses which enzyme flips each switch in a cell, OpenAI's model processes cryo-EM data with software it wrote itself, Latent Labs launches an antibody design model and signs AbbVie, the Institute for Protein Design draws RNA shapes from scratch, and Gilead signs two AI design deals in a week.">
+<link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <nav class="nav">
+    <a class="brand" href="../index.html">
+      <span class="logo">CM</span>
+      <span>Cultured Machine <span class="tagline">· biology learns to compute</span></span>
+    </a>
+    <div class="nav-links">
+      <a href="../index.html">Home</a>
+      <a href="../explainers/index.html">Explainers</a>
+      <a href="2026-12-14.html" aria-current="page">News</a>
+      <a href="index.html">Archive</a>
+      <a href="../wiki/index.html">Glossary</a>
+      <a href="../about.html">About</a>
+    </div>
+  </nav>
+</header>
+
+<main>
+  <div class="eyebrow">Weekly digest</div>
+  <h1>This week in Biotech + AI</h1>
+  <p class="meta">Week of December 14, 2026 · 5 stories · ~5 min read</p>
+  <p class="lead">Five stories this week, each in a few plain sentences, with one line on why it matters and one on what the news does not yet show.</p>
+
+  <div class="callout">
+    <strong>The week in three lines:</strong>
+    <ul class="tldr">
+      <li><a href="#story-alphafold-kinome"><strong>Cells are full of on-off tags, and for most of them nobody knows which enzyme put them there.</strong> DeepMind's new model cuts the suspect list from 33 to 12.</a></li>
+      <li><a href="#story-openai-cryoem"><strong>OpenAI's model skipped the standard microscopy software and wrote its own.</strong> It matched experts on the easy samples.</a></li>
+      <li><a href="#story-latent-x3"><strong>An antibody that tells apart two proteins differing by a single letter.</strong> Latent Labs says it was designed on the first try.</a></li>
+    </ul>
+  </div>
+
+  <div class="topic-filter" id="topicFilter">
+    <button class="topic-chip all" data-topic="all" aria-pressed="true"><span class="dot"></span>All</button>
+    <button class="topic-chip chip-foundation" data-topic="foundation" aria-pressed="false"><span class="dot"></span>Foundation</button>
+    <button class="topic-chip chip-reality" data-topic="reality" aria-pressed="false"><span class="dot"></span>Reality</button>
+    <button class="topic-chip chip-protein" data-topic="protein" aria-pressed="false"><span class="dot"></span>Protein</button>
+    <button class="topic-chip chip-funding" data-topic="funding" aria-pressed="false"><span class="dot"></span>Funding</button>
+  </div>
+
+  <div id="stories">
+
+    <article class="news-card lead topic-foundation" data-topic="foundation" id="story-alphafold-kinome">
+      <div class="rail"></div>
+      <div class="body">
+        <div class="topbar">
+          <span class="topic-tag tag-foundation">Foundation</span>
+          <span class="date">December 10, 2026</span>
+        <button class="story-share" data-share-text="Cells run on chemical on-off tags, and for more than 95% of known tag sites nobody knows which enzyme attached them. DeepMind's AlphaFold Kinome now offers a ranked guess for 150 million of them. — Cultured Machine" aria-label="Share this story" title="Share this story"><svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg></button></div>
+        <h3>DeepMind maps which enzyme flips which switch in a cell</h3>
+        <p class="dek">filling in the wiring diagram of cell signalling</p>
+        <p class="summary">Much of what a cell does is decided by small chemical tags. Enzymes called <a href="../wiki/index.html#kinase">kinases</a> clip a phosphate group onto a protein, and the tag switches that protein on or off. Scientists have catalogued a vast number of these tagged sites, but for more than 95% of them nobody knows which kinase did the tagging. On December 10 Google DeepMind released AlphaFold Kinome, a model that offers a ranked guess for each one, along with more than 150 million predictions across humans, mice, fruit flies, worms and two kinds of yeast.</p>
+        <p class="summary">The model is built on <a href="../explainers/alphafold.html">AlphaFold 3</a>. Older methods test a short scrap of the target protein against one kinase at a time. This one builds the kinase, the whole target protein and the helper chemicals the reaction needs together in 3D, then ranks every candidate kinase for each site. Tested on human sites it had not seen, it put the true kinase around 12th out of 372 candidates on average; the lab-based peptide screens it was compared with put it around 33rd. It was trained only on human and mouse data, yet in fission yeast, which split from our ancestors more than a billion years ago, the true kinase came in at a median rank of 4 out of 109. Paul Nurse's lab at the Francis Crick Institute then switched off one yeast kinase, Ark1, and the proteins the model had pointed to lost their tags within minutes.</p>
+        <div class="why"><strong>Why it matters:</strong> Many cancer drugs work by blocking a kinase, and knowing what each kinase actually controls tells drug makers what else a block might break.</div>
+        <p class="catch"><strong>The catch:</strong> The figures come from DeepMind's own blog post and an unreviewed preprint. The model judges whether a kinase <em>can</em> tag a site; in a living cell the two proteins also have to be in the same place at the same time, which the model does not see. Sites it is least sure about are flagged rather than guessed, and the predictions are free only for non-commercial research.</p>
+        <p class="sources">Sources: <a href="https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/">Google DeepMind announcement</a> · <a href="https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/Structure-based%20prediction%20of%20kinase%20signalling%20across%20evolution.pdf">Preprint (PDF)</a> · <a href="https://www.embl.org/news/science-technology/alphafold-database-to-integrate-kinase-data/">EMBL-EBI</a></p>
+      </div>
+    </article>
+
+    <article class="news-card topic-reality" data-topic="reality" id="story-openai-cryoem">
+      <div class="rail"></div>
+      <div class="body">
+        <div class="topbar">
+          <span class="topic-tag tag-reality">Reality</span>
+          <span class="date">December 10, 2026</span>
+        <button class="story-share" data-share-text="Asked to turn raw electron-microscope movies into 3D protein structures, OpenAI's model ignored the field's standard software and wrote its own. On easy samples it matched the experts. On hard ones, early mistakes snowballed. — Cultured Machine" aria-label="Share this story" title="Share this story"><svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg></button></div>
+        <h3>OpenAI's model turns microscope movies into protein structures</h3>
+        <p class="dek">testing an AI on the slow expert middle of structural biology</p>
+        <p class="summary">A <a href="../wiki/index.html#cryo-em">cryo-EM</a> microscope does not hand you a protein structure. It hands you thousands of blurry movies of frozen molecules, and a trained expert then spends a long run of judgement calls in specialist software turning them into a 3D map and fitting the atoms in. OpenAI said on December 10 that its GPT-6.2 Astra model can now do much of that job on its own. With the startup Ligo Biosciences it built a 100-task test, from raw movies through to finished atomic models.</p>
+        <p class="summary">The model worked as an <a href="../wiki/index.html#ai-agent">AI agent</a>: it planned each step and checked its own results. It did not use RELION or Coot, the programs most structural biologists rely on. It wrote its own graphics-card software for the cleanup and refinement steps instead. On three standard test samples it got within 0.1 Å of the resolutions experts had published, including 1.50 Å for apoferritin, a protein labs use to calibrate their microscopes. When it built atomic models into maps, more than 80% of them closely matched the published structures.</p>
+        <div class="why"><strong>Why it matters:</strong> Labs can now collect cryo-EM data faster than their few trained specialists can process it, so the processing is where many structures wait.</div>
+        <p class="catch"><strong>The catch:</strong> OpenAI says itself that expert-level results came mainly on the easier samples, and that on harder ones a bad early decision dragged down everything after it. Every comparison is against structures already solved; the model produced no new ones. The benchmark was built by OpenAI and its partner, and the preprint has not been reviewed.</p>
+        <p class="sources">Sources: <a href="https://openai.com/index/reconstructing-molecular-structures-with-ai">OpenAI announcement</a> · <a href="https://cdn.openai.com/pdf/cryoanalysisbench.pdf">Preprint (PDF)</a></p>
+      </div>
+    </article>
+
+    <article class="news-card topic-protein" data-topic="protein" id="story-latent-x3">
+      <div class="rail"></div>
+      <div class="body">
+        <div class="topbar">
+          <span class="topic-tag tag-protein">Protein</span>
+          <span class="date">December 10, 2026</span>
+        <button class="story-share" data-share-text="Latent Labs says its new model designed antibodies that grip a cancer-causing KRAS protein and ignore the normal version, one letter apart. AbbVie signed up the same day. The results are the company's own. — Cultured Machine" aria-label="Share this story" title="Share this story"><svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg></button></div>
+        <h3>Latent Labs designs antibodies that can tell near-twins apart</h3>
+        <p class="dek">aiming antibody design at the targets that stall drug programmes</p>
+        <p class="summary">Getting an antibody to stick to something is no longer the hard part. Getting it to stick to the right thing and ignore its close relatives is. On December 10 Latent Labs, a London and San Francisco startup founded by a former DeepMind scientist, launched Latent-X3, a model built for that problem, and announced a partnership with AbbVie on the same day.</p>
+        <p class="summary">The model designs antibodies from a description of the target, with no rounds of lab tweaking in between. Latent Labs gave it 24 difficult targets it had never seen, some with no known 3D structure, and says it produced at least one working binder for every one, usually from a single plate of designs per target. Some designs distinguished a cancer-causing form of the KRAS protein from the normal form, which differs by one amino acid; T-cell engagers built from them killed cells carrying the mutant and spared the rest. Others changed the activity of an ion channel and four <a href="../wiki/index.html#gpcr">GPCRs</a>, cell-surface receptors that are notoriously hard to hit. The company also assembled 40 <a href="../wiki/index.html#bispecific-antibody">bispecific antibodies</a> from the designs, and both arms kept working. Under the AbbVie deal, AbbVie scientists get the models and agents, plus versions built for AbbVie alone, for use across its own drug programmes.</p>
+        <div class="why"><strong>Why it matters:</strong> An antibody that also grabs a protein's healthy twin causes side effects, so precision is often what separates a drug from a failed candidate.</div>
+        <p class="catch"><strong>The catch:</strong> Every number is from the company, and the technical report it cites was not linked from the announcement. "100% hit rate" means at least one binder per target, not that most designs worked. There is no animal data yet, the model is not openly available, and AbbVie disclosed no money.</p>
+        <p class="sources">Sources: <a href="https://www.latentlabs.com/press-release/latent-labs-launches-latent-x3-a-frontier-ai-model-for-the-challenges-that-stall-drug-programs/">Latent Labs announcement</a> · <a href="https://news.abbvie.com/2026-12-10-AbbVie-and-Latent-Labs-Announce-AI-Partnership-to-Advance-Design-of-Novel-Therapeutics">AbbVie announcement</a></p>
+      </div>
+    </article>
+
+    <article class="news-card topic-protein" data-topic="protein" id="story-rfdpoly">
+      <div class="rail"></div>
+      <div class="body">
+        <div class="topbar">
+          <span class="topic-tag tag-protein">Protein</span>
+          <span class="date">December 7, 2026</span>
+        <button class="story-share" data-share-text="The tools that let scientists draw new proteins from scratch now work for RNA too. David Baker's lab designed RNA shapes that do not exist in nature, and they folded as drawn. — Cultured Machine" aria-label="Share this story" title="Share this story"><svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg></button></div>
+        <h3>Baker's lab draws new RNA shapes from scratch</h3>
+        <p class="dek">protein design methods moving over to RNA</p>
+        <p class="summary">Scientists have been drawing new proteins on a computer for years. RNA, the molecule behind mRNA vaccines and many gene-control tools, has been much harder to design in three dimensions. On December 7 the Institute for Protein Design at the University of Washington published two papers in <em>Nature Methods</em> showing RNA shapes that have never existed in nature, designed from scratch, which then folded as intended.</p>
+        <p class="summary">Two AI tools split the job. RFDpoly, an extension of the RFdiffusion protein designer, is a <a href="../wiki/index.html#diffusion-model">diffusion model</a>: it starts from random noise and refines it, step by step, into a 3D shape for RNA or DNA, alone or bound to protein. You have probably seen an image generator do the same trick, turning static into a photograph. A second model, NA-MPNN, then chooses the string of chemical letters most likely to fold into that shape. The team checked its designs with chemical footprinting and electron microscopy, and the designed protein–RNA and protein–DNA assemblies matched their computer models. It is the same <a href="../wiki/index.html#de-novo-protein-design">de novo design</a> recipe that <a href="../explainers/ai-protein-design.html">works for proteins</a>, carried over to a different molecule.</p>
+        <div class="why"><strong>Why it matters:</strong> RNA medicines and sensors are mostly built from pieces copied out of nature, and being able to draw new shapes to order widens what they can be made to do.</div>
+        <p class="catch"><strong>The catch:</strong> The press release gives no success rates or design counts. The work first appeared as a preprint in October 2025 and the code has been public since November 2025, so the news is the peer review, not the tool. These are shapes that fold correctly, not yet molecules that do a useful job in a cell.</p>
+        <p class="sources">Sources: <a href="https://www.ipd.uw.edu/2026/12/researchers-leverage-ai-protein-design-to-create-novel-rna-structures/">Institute for Protein Design announcement</a> · <a href="https://www.nature.com/articles/s41592-026-03340-2"><em>Nature Methods</em> paper</a> · <a href="https://rosettacommons.org/2025/11/24/rfdpoly-for-design-of-rna-dna-and-biopolymers-is-now-available-on-github">Code release</a></p>
+      </div>
+    </article>
+
+    <article class="news-card topic-funding" data-topic="funding" id="story-gilead-ai">
+      <div class="rail"></div>
+      <div class="body">
+        <div class="topbar">
+          <span class="topic-tag tag-funding">Funding</span>
+          <span class="date">December 8, 2026</span>
+        <button class="story-share" data-share-text="In one week Gilead widened its small-molecule deal with Genesis Molecular AI to up to $1.3 billion in milestones, and signed Chai Discovery for antibody design after testing it on targets of its own choosing. — Cultured Machine" aria-label="Share this story" title="Share this story"><svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg></button></div>
+        <h3>Gilead signs two AI design deals in one week</h3>
+        <p class="dek">a drugmaker buying AI for pills and for antibodies</p>
+        <p class="summary">Gilead now has AI companies working on both of the main kinds of drug it makes. On December 2 it widened a 2024 deal with Genesis Molecular AI, which designs small-molecule pills, paying $25 million upfront to add two targets for a total of five, with up to $1.3 billion in milestone payments across all five. On December 8 Chai Discovery said Gilead will use its antibody design platform across early research.</p>
+        <p class="summary">The two deals buy different kinds of software. Genesis's platform pairs AI models with physics-based simulation to generate drug molecules and tune many properties at once. Gilead's head of small-molecule discovery said the company had been impressed by how well the models balanced those properties on the first three targets. Chai's models design antibodies from scratch. Before signing, Gilead tested them in its own lab on targets, and specific spots on those targets, that Gilead chose; Chai says the designs bound tightly, some with picomolar <a href="../wiki/index.html#binding-affinity">binding affinity</a>. Gilead joins Bristol Myers Squibb, GSK and Roche on Chai's list of drugmaker partners this year.</p>
+        <div class="why"><strong>Why it matters:</strong> When a large drugmaker comes back to an AI partner for more, and tests another on its own targets before signing, that is a sign the tools are earning a place in ordinary drug research.</div>
+        <p class="catch"><strong>The catch:</strong> The $1.3 billion is paid only if drugs succeed, and covers targets from the old deal too. Chai disclosed no terms, and its description of Gilead's tests includes no numbers. Neither deal names a target or a disease, and no drug from either has reached a person.</p>
+        <p class="sources">Sources: <a href="https://www.fiercebiotech.com/biotech/gilead-adds-targets-genesis-ai-alliance-expanded-13b-deal">Fierce Biotech (Genesis)</a> · <a href="https://www.businesswire.com/news/home/20261208666659/en/Chai-Discovery-Announces-Partnership-with-Gilead-to-Bring-AI-Enabled-Drug-Design-Across-its-Research-Portfolio">Chai Discovery announcement</a></p>
+      </div>
+    </article>
+
+  </div>
+
+  <div class="callout" style="margin-top:36px;">
+    <strong>How this digest is made:</strong> stories are gathered from trusted biotech and AI sources, summarized in plain English, and fact-checked against the primary source before publishing. Each links out so you can go deeper. <a href="../about.html">More on the process →</a>
+  </div>
+
+  <div style="margin-top:16px; text-align:center;">
+    <a class="btn" href="https://twitter.com/intent/tweet?text=This%20week%20in%20Biotech%20%2B%20AI%20%28December%2014%2C%202026%29%20%E2%80%94%20Cultured%20Machine&url=https%3A%2F%2Fhi-kay.github.io%2Fcultured-machine%2Fnews%2F2026-12-14.html" target="_blank" rel="noopener noreferrer" style="display:inline-flex; align-items:center; gap:8px;">
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+      Share on X
+    </a>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div>© <span id="year"></span> Cultured Machine · Biotech learns to compute.</div>
+    <div><a href="../about.html">About</a> · <a href="../explainers/alphafold.html">Explainers</a> · <a href="../index.html">Home</a></div>
+  </div>
+</footer>
+
+<script>
+document.getElementById('year').textContent = new Date().getFullYear();
+
+/* Topic filter */
+(function(){
+  const filter = document.getElementById('topicFilter');
+  const chips = [...filter.querySelectorAll('.topic-chip')];
+  const cards = [...document.querySelectorAll('#stories .news-card')];
+  filter.addEventListener('click', e => {
+    const chip = e.target.closest('.topic-chip');
+    if (!chip) return;
+    chips.forEach(c => c.setAttribute('aria-pressed', c === chip ? 'true' : 'false'));
+    const topic = chip.dataset.topic;
+    cards.forEach(card => {
+      const show = (topic === 'all') || (card.dataset.topic === topic);
+      card.classList.toggle('hidden', !show);
+    });
+  });
+})();
+</script>
+<script src="../js/glossary-tooltip.js" defer></script>
+<script src="../js/share-story.js" defer></script>
+</body>
+</html>

@@ -31,6 +31,8 @@
     "genome-language-model": ["Genome language model", "An AI system trained on real DNA sequences to learn the statistical rules of what makes a stretch of DNA capable of coding for working biology."],
     "glp-1": ["GLP-1", "A natural gut hormone that triggers insulin release and signals fullness; drugs that mimic it (semaglutide, tirzepatide) are used for diabetes and weight loss."],
     "gpcr": ["GPCR", "A receptor protein in the cell membrane that relays signals into the cell; a large share of approved drugs act on this family, but antibodies have found it hard to target."],
+    "diffusion-model": ["Diffusion model", "An AI that makes something new by starting from random noise and cleaning it up step by step; in biology it builds 3D shapes for proteins, RNA or DNA."],
+    "kinase": ["Kinase", "An enzyme that sticks a phosphate tag onto another protein, switching it on or off; many cancer drugs work by blocking one."],
     "ind": ["IND application", "The application a company must file with the FDA before testing an experimental drug in people for the first time."],
     "kappa-opioid-receptor": ["Kappa opioid receptor (KOR)", "A brain receptor linked to pain, sedation, and negative mood states, studied as a drug target for depression."],
     "lipid-nanoparticle": ["Lipid nanoparticle (LNP)", "A microscopic fat-based capsule that carries fragile drugs, such as mRNA, into cells; its design largely decides which tissues the drug reaches."],

@@ -231,6 +231,7 @@ Do not put the caveat in the TL;DR. It belongs in "The catch".
   - `crispri` — CRISPRi (CRISPR interference)
   - `cryo-em` — Cryo-EM
   - `de-novo-protein-design` — De novo protein design
+  - `diffusion-model` — Diffusion model
   - `dna-methylation` — DNA methylation
   - `foundation-model` — Foundation model
   - `genome-language-model` — Genome language model
@@ -238,6 +239,7 @@ Do not put the caveat in the TL;DR. It belongs in "The catch".
   - `gpcr` — GPCR
   - `ind` — IND application
   - `kappa-opioid-receptor` — Kappa opioid receptor
+  - `kinase` — Kinase
   - `lipid-nanoparticle` — Lipid nanoparticle (LNP)
   - `madrs` — MADRS scale
   - `mdd` — Major depressive disorder
